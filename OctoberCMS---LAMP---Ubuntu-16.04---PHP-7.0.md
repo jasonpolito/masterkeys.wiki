@@ -1,7 +1,7 @@
 ### Install composer
 ```
 sudo apt-get update
-sudo apt-get install curl php-cli php-mbstring git unzip php7.0-xml php-mbstring php7.0-curl
+sudo apt-get install curl php-cli php-mbstring git unzip php7.0-xml php-mbstring php7.0-curl php7.0-zip
 cd ~
 curl -sS https://getcomposer.org/installer -o composer-setup.php
 sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
