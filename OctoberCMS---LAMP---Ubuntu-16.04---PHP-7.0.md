@@ -9,7 +9,9 @@ sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 
 ### Install OctoberCMS
 ```
-cd /var/www/ && rm -rf html/ && composer create-project october/october html && cd html/
+cd /var/www/ && rm -rf html/ && composer create-project october/october html
+sudo chown -R root:www-data html && sudo chmod -R 775 html
+cd html/
 cat ~/.digitalocean_password (copy password)
 php artisan october:install
 ```
