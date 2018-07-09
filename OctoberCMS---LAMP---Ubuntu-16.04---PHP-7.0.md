@@ -7,6 +7,13 @@ curl -sS https://getcomposer.org/installer -o composer-setup.php
 sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 ```
 
+### Install OctoberCMS
+```
+cd /var/www/ && rm -rf html/ && composer create-project october/october html && cd html/
+cat ~/.digitalocean_password (copy password)
+php artisan october:install
+```
+
 ### Enable rewrite
 ```
 sudo a2enmod rewrite
