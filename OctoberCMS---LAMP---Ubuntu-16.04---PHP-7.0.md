@@ -30,3 +30,10 @@ sudo apt-get install python-certbot-apache
 sudo certbot --apache -d example.com -d www.example.com
 sudo certbot renew --dry-run
 ```
+
+### Make swap (memory issues)
+```
+/bin/dd if=/dev/zero of=/var/swap.1 bs=1M count=1024
+/sbin/mkswap /var/swap.1
+/sbin/swapon /var/swap.1
+```
