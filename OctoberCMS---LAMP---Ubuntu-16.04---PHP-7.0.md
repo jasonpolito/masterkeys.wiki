@@ -17,7 +17,7 @@ cd /var/www/ && rm -rf html/ && composer create-project october/october html
 cd html/
 cat ~/.digitalocean_password (copy password)
 php artisan october:install
-cd ../ && sudo chown -R root:www-data html && sudo chmod -R 775 html
+cd .. && sudo chown -R root:www-data html && sudo chmod -R 775 html
 ```
 
 ### Enable rewrite
