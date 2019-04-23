@@ -34,3 +34,23 @@ sudo apt-get install python-certbot-apache
 sudo certbot --apache -d example.com -d www.example.com
 sudo certbot renew --dry-run
 ```
+
+### Configure SSH user
+```
+adduser jason
+usermod -aG sudo jason
+sudo chown -R jason:jason /var/www
+ssh-copy-id jason@your_server_ip // from local
+sudo nano /etc/ssh/sshd_config
+// Change these settings:
+    PasswordAuthentication no
+    PubkeyAuthentication yes
+    ChallengeResponseAuthentication no
+sudo systemctl reload sshd
+```
+
+### Basic firewall
+```
+sudo ufw allow OpenSSH
+sudo ufw enable
+```
