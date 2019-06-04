@@ -37,10 +37,11 @@ sudo certbot renew --dry-run
 
 ### Configure SSH user
 ```
-adduser jason
-usermod -aG sudo jason
+sudo adduser jason
+sudo usermod -aG sudo jason
+sudo usermod -a -G www-data
 sudo chown -R jason:jason /var/www
-ssh-copy-id jason@your_server_ip // from local
+ssh-copy-id jason@your_server_ip // from local!
 sudo nano /etc/ssh/sshd_config
 // Change these settings:
     PasswordAuthentication no
