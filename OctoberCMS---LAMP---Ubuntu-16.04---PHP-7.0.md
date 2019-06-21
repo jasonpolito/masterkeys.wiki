@@ -1,7 +1,7 @@
 ### Install composer
 ```
 sudo apt-get update
-sudo apt-get install curl php-cli php-mbstring git unzip php7.0-xml php-mbstring php7.0-curl php7.0-zip composer
+sudo apt-get install curl php-cli php-mbstring git unzip php-xml php-mbstring php-curl php-zip composer
 ```
 
 ### Make swap (memory issues)
